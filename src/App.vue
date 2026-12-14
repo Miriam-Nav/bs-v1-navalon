@@ -1,14 +1,16 @@
 <script setup>
-// Importa las diapositivas y los componentes principales
-import { slides } from './data/cafeteriaData'
+// Importa los datos y los componentes de la página
+import { slides, productos } from './data/cafeteriaData'
 import NavBar from './components/NavBar.vue'
 import Carrusel from './components/Carrusel.vue'
+import Carta from './components/Carta.vue'
 </script>
 
 <template>
   <NavBar />
   <main>
-    <!-- Pasa el array de diapositivas al carrusel por props -->
+    <!-- Pasa las diapositivas al carrusel y los productos a la carta por props -->
     <Carrusel :slides="slides" />
+    <Carta :productos="productos" />
   </main>
 </template>
