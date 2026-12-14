@@ -9,7 +9,7 @@ const props = defineProps({
   },
 })
 
-// Formatea el precio numérico a euros con el formato español (ej. 2,80 €)
+// Formatea el precio numérico a euros
 const precioFormateado = computed(() =>
   new Intl.NumberFormat('es-ES', {
     style: 'currency',
@@ -21,7 +21,7 @@ const precioFormateado = computed(() =>
 <template>
   <!-- Tarjeta de Bootstrap con altura completa -->
   <div class="card h-100">
-    <!-- Muestra la imagen del producto arriba -->
+    <!-- Imagen del producto -->
     <img
       :src="producto.imagen"
       :alt="producto.nombre"
@@ -30,7 +30,7 @@ const precioFormateado = computed(() =>
     />
 
     <div class="card-body d-flex flex-column">
-      <!-- Muestra las etiquetas Nuevo y Vegano solo si son verdaderas -->
+      <!-- Etiquetas Nuevo y Vegano solo si son verdaderas -->
       <div v-if="producto.nuevo || producto.vegano" class="d-flex gap-2 mb-2">
         <span v-if="producto.nuevo" class="badge text-bg-warning">Nuevo</span>
         <span v-if="producto.vegano" class="badge text-bg-success">Vegano</span>
@@ -41,7 +41,7 @@ const precioFormateado = computed(() =>
         {{ producto.descripcion }}
       </p>
 
-      <!-- Muestra el precio formateado en euros -->
+      <!-- Precio formateado en euros -->
       <p class="fw-bold mb-0">{{ precioFormateado }}</p>
     </div>
   </div>

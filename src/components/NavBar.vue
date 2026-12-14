@@ -1,5 +1,5 @@
 <script setup>
-// Barra de navegación fija con enlaces a las secciones
+// Barra de navegación con enlaces
 </script>
 
 <template>
@@ -10,7 +10,7 @@
         <i class="bi bi-cup-hot-fill me-2"></i>Café Alba
       </a>
 
-      <!-- Muestra el botón hamburguesa en móvil -->
+      <!-- Botón hamburguesa en móvil -->
       <button
         class="navbar-toggler"
         type="button"

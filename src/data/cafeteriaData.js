@@ -1,4 +1,4 @@
-// Guarda las diapositivas del carrusel principal
+// Diapositivas del carrusel
 export const slides = [
   {
     id: 1,
@@ -20,7 +20,7 @@ export const slides = [
   },
 ]
 
-// Guarda los productos de la carta con categoría, precio numérico y etiquetas
+// Productos de la carta
 export const productos = [
   {
     id: 1,
@@ -104,7 +104,7 @@ export const productos = [
   },
 ]
 
-// Guarda el horario semanal de apertura
+// Horario semanal
 export const horario = [
   { id: 1, dia: 'Lunes', horas: '08:00 - 20:00' },
   { id: 2, dia: 'Martes', horas: '08:00 - 20:00' },
