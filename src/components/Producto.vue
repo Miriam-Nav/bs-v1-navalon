@@ -20,7 +20,7 @@ const precioFormateado = computed(() =>
 
 <template>
   <!-- Tarjeta de Bootstrap con altura completa -->
-  <div class="card h-100 shadow-sm">
+  <div class="card h-100">
     <!-- Muestra la imagen del producto arriba -->
     <img
       :src="producto.imagen"
