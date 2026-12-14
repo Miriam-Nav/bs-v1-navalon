@@ -10,11 +10,11 @@ const props = defineProps({
   },
 })
 
-// Define las categorías disponibles y guarda la pestaña activa
+// Categorías disponibles y guarda la pestaña activa
 const categorias = ['Todas', 'Bebidas', 'Dulces', 'Salados']
 const categoriaActiva = ref('Todas')
 
-// Filtra los productos según la categoría seleccionada
+// Filtra los productos por la categoría seleccionada
 const productosFiltrados = computed(() => {
   if (categoriaActiva.value === 'Todas') {
     return props.productos
@@ -29,7 +29,7 @@ const productosFiltrados = computed(() => {
     <div class="container">
       <h2 class="mb-4">Nuestra carta</h2>
 
-      <!-- Muestra las pestañas de Bootstrap para filtrar por categoría -->
+      <!-- Pestañas de Bootstrap para filtrar por categoría -->
       <ul class="nav nav-tabs mb-4">
         <li v-for="categoria in categorias" :key="categoria" class="nav-item">
           <button
@@ -43,7 +43,7 @@ const productosFiltrados = computed(() => {
         </li>
       </ul>
 
-      <!-- Rejilla responsive: 1 en móvil, 2 en tablet, 3 en escritorio y 4 en pantalla grande -->
+      <!-- Rejilla responsive -->
       <div class="row g-4">
         <div
           v-for="producto in productosFiltrados"

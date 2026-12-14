@@ -9,7 +9,7 @@ defineProps({
 </script>
 
 <template>
-  <!-- Sección de inicio con el carrusel de Bootstrap -->
+  <!-- Carrusel de Bootstrap -->
   <section id="inicio">
     <div id="carruselCafeteria" class="carousel slide" data-bs-ride="carousel">
       <!-- Indicadores inferiores -->
@@ -46,7 +46,7 @@ defineProps({
         </div>
       </div>
 
-      <!-- Controles de anterior y siguiente -->
+      <!-- Flechas de anterior y siguiente -->
       <button
         class="carousel-control-prev"
         type="button"

@@ -1,5 +1,5 @@
 <script setup>
-// Recibe el array del horario semanal desde App.vue
+// Recibe el array del horario desde App.vue
 defineProps({
   horario: {
     type: Array,
@@ -9,11 +9,11 @@ defineProps({
 </script>
 
 <template>
-  <!-- Sección de horario y contacto en dos columnas responsive -->
+  <!-- Sección de horario y contacto en dos columnas -->
   <section id="horario" class="py-5 bg-light border-top">
     <div class="container">
       <div class="row g-5">
-        <!-- Columna izquierda: tabla de horarios -->
+        <!-- Tabla de horarios -->
         <div class="col-12 col-lg-6">
           <h2 class="mb-4">Horario</h2>
 
@@ -35,7 +35,7 @@ defineProps({
           </div>
         </div>
 
-        <!-- Columna derecha: datos de contacto y mapa -->
+        <!-- Datos de contacto y mapa -->
         <div id="contacto" class="col-12 col-lg-6">
           <h2 class="mb-4">Contacto y ubicación</h2>
 
