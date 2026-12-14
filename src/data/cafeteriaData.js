@@ -1,0 +1,116 @@
+// Guarda las diapositivas del carrusel principal
+export const slides = [
+  {
+    id: 1,
+    titulo: 'Café de especialidad recién molido',
+    subtitulo: 'Tostado artesanal cada semana y preparado al momento en el corazón del barrio.',
+    imagen: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 2,
+    titulo: 'Bollería casera cada mañana',
+    subtitulo: 'Croissants, tartas y opciones veganas recién salidas del horno.',
+    imagen: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 3,
+    titulo: 'Tu rincón tranquilo del barrio',
+    subtitulo: 'Un espacio luminoso y acogedor para desayunar, leer o trabajar.',
+    imagen: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80',
+  },
+]
+
+// Guarda los productos de la carta con categoría, precio numérico y etiquetas
+export const productos = [
+  {
+    id: 1,
+    nombre: 'Flat White',
+    descripcion: 'Doble espresso con leche vaporizada de textura cremosa.',
+    precio: 2.8,
+    imagen: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Bebidas',
+    nuevo: false,
+    vegano: false,
+  },
+  {
+    id: 2,
+    nombre: 'Matcha Latte de Avena',
+    descripcion: 'Té verde matcha ceremonial batido con bebida vegetal de avena.',
+    precio: 3.6,
+    imagen: 'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Bebidas',
+    nuevo: true,
+    vegano: true,
+  },
+  {
+    id: 3,
+    nombre: 'Cold Brew Naranja',
+    descripcion: 'Café infusionado en frío durante 18 horas con un toque de naranja.',
+    precio: 3.2,
+    imagen: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Bebidas',
+    nuevo: true,
+    vegano: true,
+  },
+  {
+    id: 4,
+    nombre: 'Croissant de Mantequilla',
+    descripcion: 'Hojaldre francés crujiente horneado cada mañana.',
+    precio: 2.2,
+    imagen: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Dulces',
+    nuevo: false,
+    vegano: false,
+  },
+  {
+    id: 5,
+    nombre: 'Bizcocho de Plátano y Nueces',
+    descripcion: 'Esponjoso, casero y elaborado sin ingredientes de origen animal.',
+    precio: 3.4,
+    imagen: 'https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Dulces',
+    nuevo: false,
+    vegano: true,
+  },
+  {
+    id: 6,
+    nombre: 'Tarta de Queso al Horno',
+    descripcion: 'Porción cremosa de tarta de queso casera con base de galleta.',
+    precio: 4.2,
+    imagen: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Dulces',
+    nuevo: true,
+    vegano: false,
+  },
+  {
+    id: 7,
+    nombre: 'Tostada de Aguacate y Semillas',
+    descripcion: 'Pan de masa madre con aguacate machacado, limón y sésamo.',
+    precio: 4.5,
+    imagen: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Salados',
+    nuevo: false,
+    vegano: true,
+  },
+  {
+    id: 8,
+    nombre: 'Sándwich de Pesto y Mozzarella',
+    descripcion: 'Pan rústico caliente con tomate seco, mozzarella fresca y pesto.',
+    precio: 5.2,
+    imagen: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80',
+    categoria: 'Salados',
+    nuevo: true,
+    vegano: false,
+  },
+]
+
+// Guarda el horario semanal de apertura
+export const horario = [
+  { id: 1, dia: 'Lunes', horas: '08:00 - 20:00' },
+  { id: 2, dia: 'Martes', horas: '08:00 - 20:00' },
+  { id: 3, dia: 'Miércoles', horas: '08:00 - 20:00' },
+  { id: 4, dia: 'Jueves', horas: '08:00 - 20:30' },
+  { id: 5, dia: 'Viernes', horas: '08:00 - 21:00' },
+  { id: 6, dia: 'Sábado', horas: '09:00 - 21:00' },
+  { id: 7, dia: 'Domingo', horas: '09:30 - 15:00' },
+]
