@@ -5,7 +5,7 @@
 <template>
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
-      <!-- Muestra el icono y el nombre de la cafetería -->
+      <!-- Icono y nombre de la cafetería -->
       <a class="navbar-brand" href="#inicio">
         <i class="bi bi-cup-hot-fill me-2"></i>Café Alba
       </a>
